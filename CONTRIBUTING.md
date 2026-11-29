@@ -38,8 +38,7 @@ shared gallery and desktop entry point.
 tests in headless Chrome (install Chrome or set `CHROME_BIN`); `web:build` generates
 the static site in `sample/build/dist/wasmJs/productionExecutable/`.
 Gradle manages Node.js and Yarn. Commit `kotlin-js-store/wasm/yarn.lock` when web
-dependencies change. CI tests the Wasm library and uploads the production site as
-the `web-gallery` artifact for preview or hosting.
+dependencies change. CI tests the Wasm library and builds the production site.
 The [GitHub Pages workflow](.github/workflows/pages.yml) deploys the
 [public gallery](https://blog.ggoggam.dev/inklet/) on pushes to `main` or a manual
 workflow run. In repository Settings → Pages, the build source is **GitHub Actions**.
